@@ -1,6 +1,6 @@
 # Hi there, I'm Francisco Natale
 
-**Backend Engineer & Systems Architect** · Río Cuarto, Argentina
+**Backend Engineer** · Río Cuarto, Argentina
 
 I specialize in designing and engineering resilient backend architectures, transactional systems, and high-concurrency APIs with **Java & Spring Boot**. My focus centers on clean and hexagonal architecture, data consistency, idempotency, and offline-first capabilities. Alongside core backend engineering, I develop developer experience (DevEx) tooling and build practical **AI agentic workflows** (NL2SQL pipelines, automated test generation, and intelligent automation).
 
@@ -50,7 +50,7 @@ I specialize in designing and engineering resilient backend architectures, trans
 
 ### Background & Education
 
-- **Analista en Computación** (Graduado, GPA: 8.76) — *Universidad Nacional de Río Cuarto (UNRC)*
-- **Licenciatura en Ciencias de la Computación** (En curso) — *Universidad Nacional de Río Cuarto (UNRC)*
+- **Analista en Computación** (Graduate, GPA: 8.76) — *Universidad Nacional de Río Cuarto (UNRC)*
+- **Licenciatura en Ciencias de la Computación** (In progress) — *Universidad Nacional de Río Cuarto (UNRC)*
 
 ---
